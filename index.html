@@ -1,5 +1,5 @@
-<!DOCTYPE html>
 
+<!DOCTYPE html>
 <html lang="pt-BR">
 <head>
     <meta charset="UTF-8">
@@ -13,12 +13,10 @@
     >
 
     <meta name="robots" content="index, follow">
-
     <link rel="canonical" href="https://safesamas.vercel.app/">
-
     <link rel="manifest" href="/manifest.json">
 
-    <!-- Open Graph: compartilhamento em redes sociais e aplicativos -->
+    <!-- Open Graph -->
     <meta property="og:type" content="website">
     <meta property="og:title" content="Safe Samas | Proteção e identificação inteligente">
     <meta
@@ -41,79 +39,281 @@
 
     <link rel="stylesheet" href="css/style.css?v=1.1">
 
+    <!-- Estilo exclusivo da página inicial -->
+    <style>
+        .home-page {
+            padding: 24px 15px;
+        }
+
+        .home-card {
+            width: 92%;
+            max-width: 410px;
+            padding: 28px 25px 22px;
+            background: rgba(255, 255, 255, 0.91);
+            border: 1px solid rgba(255, 255, 255, 0.7);
+            border-radius: 22px;
+            box-shadow: 0 14px 38px rgba(15, 35, 55, 0.22);
+            backdrop-filter: blur(8px);
+            -webkit-backdrop-filter: blur(8px);
+        }
+
+        .home-header {
+            text-align: center;
+        }
+
+        .home-logo {
+            display: block;
+            width: 82px;
+            height: 82px;
+            object-fit: contain;
+            margin: 0 auto 9px;
+        }
+
+        .home-header h1 {
+            color: #1f3b57;
+            font-size: 30px;
+            line-height: 1.2;
+            margin-bottom: 7px;
+            letter-spacing: -0.6px;
+        }
+
+        .home-description {
+            color: #5b6875;
+            font-size: 14px;
+            line-height: 1.5;
+            margin: 0 auto;
+            max-width: 290px;
+        }
+
+        .home-qr {
+            display: block;
+            width: 145px;
+            height: 145px;
+            object-fit: contain;
+            margin: 18px auto 9px;
+            border-radius: 13px;
+        }
+
+        .home-slogan {
+            color: #526476;
+            font-size: 12px;
+            font-weight: 600;
+            letter-spacing: 0.2px;
+            margin: 0 0 21px;
+        }
+
+        .home-nav {
+            display: flex;
+            flex-direction: column;
+            gap: 10px;
+        }
+
+        .home-link,
+        .home-install {
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            gap: 11px;
+            width: 100%;
+            min-height: 47px;
+            padding: 12px 16px;
+            border: 1px solid transparent;
+            border-radius: 11px;
+            background: #1f3b57;
+            color: #fff;
+            font-size: 14px;
+            font-weight: 600;
+            text-decoration: none;
+            cursor: pointer;
+            transition: background 0.2s ease, transform 0.2s ease;
+        }
+
+        .home-link:hover,
+        .home-install:hover {
+            background: #295378;
+            color: #fff;
+            transform: translateY(-2px);
+        }
+
+        .home-link svg,
+        .home-install svg {
+            width: 19px;
+            height: 19px;
+            flex-shrink: 0;
+            stroke: currentColor;
+            fill: none;
+            stroke-width: 1.8;
+            stroke-linecap: round;
+            stroke-linejoin: round;
+        }
+
+        .home-install {
+            display: none;
+            background: #fff;
+            color: #1f3b57;
+            border-color: #cbd8e4;
+        }
+
+        .home-install:hover {
+            background: #edf4fa;
+            color: #1f3b57;
+        }
+
+        .home-divider {
+            border: 0;
+            border-top: 1px solid #dce4eb;
+            margin: 21px 0 15px;
+        }
+
+        .home-footer {
+            margin: 0;
+            text-align: center;
+        }
+
+        .home-footer p {
+            margin: 0;
+            font-size: 11px;
+            color: #73808b;
+            line-height: 1.8;
+        }
+
+        .home-footer a {
+            color: #526476;
+            text-decoration: none;
+        }
+
+        .home-footer a:hover {
+            color: #1f3b57;
+            text-decoration: underline;
+        }
+
+        @media (max-width: 600px) {
+            .home-page {
+                padding: 18px 10px;
+            }
+
+            .home-card {
+                width: 94%;
+                padding: 24px 19px 19px;
+            }
+
+            .home-logo {
+                width: 76px;
+                height: 76px;
+            }
+
+            .home-header h1 {
+                font-size: 27px;
+            }
+
+            .home-qr {
+                width: 135px;
+                height: 135px;
+            }
+        }
+    </style>
 </head>
 
-<body>
-    <main class="container">
+<body class="home-page">
 
-        <header>
+    <main class="container home-card">
+
+        <header class="home-header">
+
             <img
                 src="assets/images/escudo.png"
                 alt="Logo Safe Samas"
-                style="max-width: 100px; display: block; margin: 0 auto 15px auto;"
+                class="home-logo"
             >
 
             <h1>Safe Samas</h1>
 
-            <p>
+            <p class="home-description">
                 Tecnologia para proteger aquilo que é importante para você.
             </p>
+
         </header>
 
         <!-- QR Code -->
         <img
             src="assets/images/scan.png"
             alt="QR Code Safe Samas"
-            style="width: 100%; max-width: 200px; margin: 20px auto; display: block; border-radius: 15px;"
+            class="home-qr"
         >
 
-        <!-- Selo Passo a Passo -->
-        <p style="font-size:14px; color:#555; margin-top:15px;">
-            📱 Escaneie • Cadastre • Proteja
+        <p class="home-slogan">
+            Escaneie <span aria-hidden="true">•</span>
+            Cadastre <span aria-hidden="true">•</span>
+            Proteja
         </p>
 
         <!-- Navegação principal -->
-        <nav aria-label="Navegação principal">
+        <nav class="home-nav" aria-label="Navegação principal">
 
-            <a href="como-funciona.html">
-                <button class="btn-samas">🛡 Como Funciona</button>
+            <a href="como-funciona.html" class="home-link">
+                <svg viewBox="0 0 24 24" aria-hidden="true">
+                    <path d="M12 22s8-4 8-11V5l-8-3-8 3v6c0 7 8 11 8 11z"/>
+                    <path d="m9 12 2 2 4-4"/>
+                </svg>
+                <span>Como Funciona</span>
             </a>
 
-            <a href="kits.html">
-                <button class="btn-samas">🎁 Conheça nossos Kits</button>
+            <a href="kits.html" class="home-link">
+                <svg viewBox="0 0 24 24" aria-hidden="true">
+                    <path d="M20 12v10H4V12"/>
+                    <path d="M2 7h20v5H2z"/>
+                    <path d="M12 22V7"/>
+                    <path d="M12 7H7.5a2.5 2.5 0 1 1 2.5-2.5C10 6 12 7 12 7z"/>
+                    <path d="M12 7h4.5A2.5 2.5 0 1 0 14 4.5C14 6 12 7 12 7z"/>
+                </svg>
+                <span>Conheça nossos Kits</span>
             </a>
 
-            <a href="solucoes.html">
-                <button class="btn-samas">💼 Conheça nossas Soluções</button>
+            <a href="solucoes.html" class="home-link">
+                <svg viewBox="0 0 24 24" aria-hidden="true">
+                    <rect x="3" y="7" width="18" height="14" rx="2"/>
+                    <path d="M8 7V5a2 2 0 0 1 2-2h4a2 2 0 0 1 2 2v2"/>
+                    <path d="M3 12h18"/>
+                    <path d="M10 12v2h4v-2"/>
+                </svg>
+                <span>Conheça nossas Soluções</span>
             </a>
 
-            <br>
-
-            <a href="login.html">
-                <button class="btn-samas">🔑 Entrar</button>
+            <a href="login.html" class="home-link">
+                <svg viewBox="0 0 24 24" aria-hidden="true">
+                    <path d="M10 17l5-5-5-5"/>
+                    <path d="M15 12H3"/>
+                    <path d="M12 3h6a3 3 0 0 1 3 3v12a3 3 0 0 1-3 3h-6"/>
+                </svg>
+                <span>Entrar</span>
             </a>
 
-            <!-- Botão de instalação do aplicativo -->
+            <!-- Instalação do aplicativo -->
             <button
                 id="btnInstalar"
-                class="btn-samas"
-                style="display: none;"
+                class="home-install"
                 type="button"
             >
-                📱 Instalar aplicativo
+                <svg viewBox="0 0 24 24" aria-hidden="true">
+                    <rect x="5" y="2" width="14" height="20" rx="2"/>
+                    <path d="M12 7v7"/>
+                    <path d="m9 11 3 3 3-3"/>
+                </svg>
+                <span>Instalar aplicativo</span>
             </button>
 
             <a href="cadastro.html" style="display: none;">
-                <button class="btn-samas">➕ Cadastrar</button>
+                <button class="home-link" type="button">Cadastrar</button>
             </a>
 
         </nav>
 
-        <hr style="margin: 20px 0;">
+        <hr class="home-divider">
 
-        <footer>
-            <p style="font-size: 12px;">
-                <a href="politica.html">Política de Privacidade</a> |
+        <footer class="home-footer">
+            <p>
+                <a href="politica.html">Política de Privacidade</a>
+                &nbsp;|&nbsp;
                 <a href="termos.html">Termos de Uso</a>
             </p>
         </footer>
@@ -151,7 +351,7 @@
 
             deferredPrompt = event;
 
-            btnInstalar.style.display = "block";
+            btnInstalar.style.display = "flex";
         });
 
         btnInstalar.addEventListener("click", async () => {

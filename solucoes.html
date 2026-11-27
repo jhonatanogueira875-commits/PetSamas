@@ -1,3 +1,4 @@
+
 <!DOCTYPE html>
 <html lang="pt-BR">
 <head>
@@ -27,71 +28,254 @@
     <link rel="stylesheet" href="css/style.css">
     <link rel="icon" href="assets/images/favicon.png">
 
+    <style>
+
+        /* Identidade visual Safe Samas */
+
+        .container.pagina-solucoes {
+            width: min(100% - 30px, 850px);
+            max-width: 850px;
+            margin: 35px auto;
+            padding: 30px;
+            box-sizing: border-box;
+
+            background: rgba(15, 35, 55, 0.94);
+            color: #f4f7fb;
+
+            border: 1px solid rgba(255, 255, 255, 0.12);
+            border-radius: 18px;
+
+            box-shadow: 0 12px 35px rgba(0, 0, 0, 0.35);
+            backdrop-filter: blur(8px);
+            -webkit-backdrop-filter: blur(8px);
+        }
+
+        .pagina-solucoes #logo {
+            display: block;
+            max-width: 105px;
+            height: auto;
+            margin: 0 auto 15px;
+        }
+
+        .pagina-solucoes h1 {
+            color: #ffffff;
+            text-align: center;
+            margin-bottom: 12px;
+        }
+
+        .pagina-solucoes .subtitulo {
+            color: #c9d8e8;
+            text-align: center;
+            line-height: 1.6;
+            margin-bottom: 28px;
+        }
+
+        .pagina-solucoes hr {
+            border: 0;
+            border-top: 1px solid rgba(255, 255, 255, 0.17);
+            margin: 28px 0;
+        }
+
+        /* Cartões de soluções */
+
+        .grade-solucoes {
+            display: grid;
+            grid-template-columns: repeat(2, minmax(0, 1fr));
+            gap: 15px;
+            margin: 25px 0;
+        }
+
+        .card-solucao {
+            padding: 22px 18px;
+            box-sizing: border-box;
+
+            background: rgba(32, 59, 85, 0.82);
+            border: 1px solid rgba(255, 255, 255, 0.10);
+            border-radius: 13px;
+
+            transition: transform 0.2s ease, background 0.2s ease;
+        }
+
+        .card-solucao:hover {
+            transform: translateY(-3px);
+            background: rgba(40, 72, 102, 0.95);
+        }
+
+        .card-solucao h2 {
+            color: #ffffff;
+            font-size: 1.2rem;
+            margin: 0 0 10px;
+        }
+
+        .card-solucao p {
+            color: #d3deea;
+            line-height: 1.6;
+            margin: 0;
+        }
+
+        /* Mensagem final */
+
+        .mensagem-final {
+            padding: 25px 20px;
+            margin: 30px 0;
+            text-align: center;
+
+            background: rgba(32, 59, 85, 0.65);
+            border: 1px solid rgba(255, 255, 255, 0.10);
+            border-radius: 14px;
+        }
+
+        .mensagem-final h2 {
+            color: #ffffff;
+            margin: 0 0 12px;
+        }
+
+        .mensagem-final p {
+            color: #d3deea;
+            line-height: 1.65;
+            margin: 0;
+        }
+
+        /* Botões */
+
+        .pagina-solucoes .btn-samas {
+            display: block;
+            width: 100%;
+            max-width: 340px;
+            margin: 16px auto;
+            padding: 14px 20px;
+
+            background: #f1f5f9;
+            color: #142b42;
+
+            border: none;
+            border-radius: 9px;
+            font-size: 1rem;
+            font-weight: bold;
+            cursor: pointer;
+
+            transition: background 0.2s ease, transform 0.2s ease;
+        }
+
+        .pagina-solucoes .btn-samas:hover {
+            background: #ffffff;
+            transform: translateY(-2px);
+        }
+
+        .pagina-solucoes a {
+            text-decoration: none;
+        }
+
+        /* Responsividade */
+
+        @media (max-width: 600px) {
+
+            .container.pagina-solucoes {
+                width: calc(100% - 20px);
+                margin: 15px auto;
+                padding: 20px 14px;
+                border-radius: 14px;
+            }
+
+            .pagina-solucoes h1 {
+                font-size: 1.55rem;
+            }
+
+            .grade-solucoes {
+                grid-template-columns: 1fr;
+                gap: 12px;
+            }
+
+            .card-solucao {
+                padding: 19px 16px;
+            }
+
+            .mensagem-final {
+                padding: 20px 15px;
+            }
+        }
+
+    </style>
+
 </head>
 
 <body>
 
-<main class="container">
+<main class="container pagina-solucoes">
 
-<img src="assets/images/escudo.png" id="logo" alt="Safe Samas">
+    <img src="assets/images/escudo.png" id="logo" alt="Safe Samas">
 
-<h1>💼 Nossas Soluções</h1>
+    <h1>💼 Nossas Soluções</h1>
 
-<p class="subtitulo">
-Uma única tecnologia para proteger aquilo que realmente importa.
-</p>
+    <p class="subtitulo">
+        Uma única tecnologia para proteger aquilo que realmente importa.
+    </p>
 
-<hr><br>
+    <hr>
 
-<h2>🐶 Pets</h2>
-<p>Identificação rápida para facilitar o retorno do animal ao responsável.</p>
+    <div class="grade-solucoes">
 
-<br>
+        <section class="card-solucao">
+            <h2>🐶 Pets</h2>
+            <p>
+                Identificação rápida para facilitar o retorno do animal ao responsável.
+            </p>
+        </section>
 
-<h2>🎒 Objetos Pessoais</h2>
-<p>Mochilas, malas, notebooks, celulares, documentos, chaves e muito mais.</p>
+        <section class="card-solucao">
+            <h2>🎒 Objetos Pessoais</h2>
+            <p>
+                Mochilas, malas, notebooks, celulares, documentos, chaves e muito mais.
+            </p>
+        </section>
 
-<br>
+        <section class="card-solucao">
+            <h2>🏢 Empresas</h2>
+            <p>
+                Controle e identificação de patrimônio, equipamentos e ferramentas.
+            </p>
+        </section>
 
-<h2>🏢 Empresas</h2>
-<p>Controle e identificação de patrimônio, equipamentos e ferramentas.</p>
+        <section class="card-solucao">
+            <h2>🏫 Escolas</h2>
+            <p>
+                Material escolar, mochilas e objetos perdidos podem voltar ao proprietário rapidamente.
+            </p>
+        </section>
 
-<br>
+        <section class="card-solucao">
+            <h2>🚲 Equipamentos</h2>
+            <p>
+                Bicicletas, câmeras, instrumentos musicais e qualquer outro bem identificado.
+            </p>
+        </section>
 
-<h2>🏫 Escolas</h2>
-<p>Material escolar, mochilas e objetos perdidos podem voltar ao proprietário rapidamente.</p>
+    </div>
 
-<br>
+    <hr>
 
-<h2>🚲 Equipamentos</h2>
-<p>Bicicletas, câmeras, instrumentos musicais e qualquer outro bem identificado.</p>
+    <div class="mensagem-final">
 
-<br>
+        <h2>O limite é a sua criatividade.</h2>
 
-<hr><br>
+        <p>
+            Se pode receber um QR Code,
+            pode ser protegido pelo Safe Samas.
+        </p>
 
-<h2>O limite é a sua criatividade.</h2>
+    </div>
 
-<p>
-Se pode receber um QR Code,
-pode ser protegido pelo Safe Samas.
-</p>
+    <a href="login.html">
+        <button class="btn-samas">
+            🔐 Entrar na minha conta
+        </button>
+    </a>
 
-<br>
-
-<a href="login.html">
-    <button class="btn-samas">
-        🔐 Entrar na minha conta
-    </button>
-</a>
-
-<br>
-
-<a href="index.html">
-    <button class="btn-samas">
-        ← Página Inicial
-    </button>
-</a>
+    <a href="index.html">
+        <button class="btn-samas">
+            ← Página Inicial
+        </button>
+    </a>
 
 </main>
 
